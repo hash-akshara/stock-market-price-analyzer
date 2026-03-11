@@ -1,0 +1,9 @@
+yfinance==0.2.36
+pandas>=2.2.3
+numpy>=1.26
+plotly==5.18.0
+dash==2.14.1
+scikit-learn>=1.4
+pandas-datareader==0.10.0
+python-dotenv==1.0.0
+dash-bootstrap-components==1.5.0
